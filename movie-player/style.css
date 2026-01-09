@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.player{
+    width: 800px;
+    max-width: 95%;
+    background: #000;
+    border-radius: 12px;
+    overflow: hidden;
+box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+}
+.player video{
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #000;
+}
+vide::-webkit-media-controls-play-button, video::-webkit-media-controls-volume-slider{
+    filter: invert(1);
+}
+.title{
+    padding: 12px;
+    color: #fff;
+    text-align: center;
+    background: linear-gradient(to right, #222, #000);
+    letter-spacing: 1px;
+}
